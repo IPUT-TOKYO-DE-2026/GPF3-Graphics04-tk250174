@@ -61,5 +61,4 @@ void FrameBufferEmulator::drawUser(unsigned char* buff, int mode, int keyLevel, 
         break;
     }
     drawFilledCircle(buff, width, height, radius, centerX, centerY, color);
-
 }
